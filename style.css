@@ -132,3 +132,18 @@ body {
     transform: scaleX(-1);
     display: inline-block;
 }
+/* تحسين العرض على شاشات الجوال */
+.card-container {
+    width: 90%;          /* لترك مساحة فارغة 5% على اليمين واليسار */
+    max-width: 400px;     /* أقصى عرض للبطاقة كي لا تتوسع أكثر من اللازم */
+    margin: 20px auto;    /* مسافة مريحة من الأعلى والأسفل وتوسيط البطاقة */
+    padding: 15px;        /* مساحة داخلية مريحة */
+}
+
+/* تصغير ارتفاع الصورة قليلاً لكي يظهر النص تحتها فوراً */
+.profile-img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
