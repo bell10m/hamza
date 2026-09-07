@@ -127,3 +127,8 @@ body {
     font-size: 0.7rem;
     color: #444444;
 }
+/* تعديل اتجاه أيقونة الاتصال */
+.fa-phone-alt {
+    transform: scaleX(-1);
+    display: inline-block;
+}
