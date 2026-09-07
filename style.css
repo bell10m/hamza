@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif; /* تطبيق الخط العربي الحديث */
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 10px;
+}
+
+.card-container {
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+}
+
+/* الإطار المحيط بالصورة */
+.image-box {
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 8px;
+    background-color: #0a0a0a;
+    margin-bottom: 20px;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 15px;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* الأسماء بالعنوان واللقب */
+.title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600; /* وزن متوسط لإعطائه شكلاً أنيقاً */
+    color: #ffffff;
+    margin-bottom: 2px;
+}
+
+.name {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.9rem;
+    font-weight: 800; /* وزن عريض ليميز الاسم الرئيسي */
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+/* صندوق الوصف */
+.bio-box {
+    background-color: #161616;
+    border: 1px solid #222222;
+    border-radius: 14px;
+    padding: 14px 10px;
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: #cccccc;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* زر LinkedIn */
+.linkedin-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background-color: #2f7dbd;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 15px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.linkedin-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* شبكة الأيقونات المربعة */
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.grid-box {
+    background-color: #161616;
+    border: 1px solid #222222;
+    border-radius: 16px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 1.8rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.grid-box:hover {
+    background-color: #222222;
+    transform: translateY(-2px);
+}
+
+/* ألوان الأيقونات */
+.green-icon { color: #25d366; }
+.blue-icon { color: #1877f2; }
+.instagram-icon { color: #e4405f; }
+.yellow-icon { color: #fffc00; }
+.telegram-icon { color: #0088cc; }
+
+/* الحقوق */
+.footer {
+    font-size: 0.7rem;
+    color: #444444;
+}
